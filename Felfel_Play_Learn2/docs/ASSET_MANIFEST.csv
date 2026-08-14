@@ -1,104 +1,104 @@
 file,name,group,w,h,mode,background,alpha,verdict,defects,action,bytes
-bg_home_midground.png,bg_home_midground,Scene backdrop,418,418,RGB,Opaque scene,none,BLOCKED,"CONTENT MISMATCH: Shows a complete hill/house/path scene, not a separable midground layer.; FRAMING: Black letterbox bars top and bottom.",Pixels do not depict the named subject. Needs the correct source render.,250947
-bg_home_sky.png,bg_home_sky,Scene backdrop,1536,1024,RGB,Opaque scene,none,BLOCKED,TRUNCATED PNG - 582/1024 rows lost to black (57%),Source PNG is incomplete. Needs a re-export of the original render.,731648
-bg_numbergarden.png,bg_numbergarden,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,2890882
-bg_parentzone.png,bg_parentzone,Scene backdrop,418,418,RGB,Opaque scene,none,BLOCKED,CONTENT MISMATCH: Frame contains two unrelated images divided by a black bar.; FRAMING: Black divider bar; two images in one frame.,Pixels do not depict the named subject. Needs the correct source render.,240133
-bg_results.png,bg_results,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,1882824
-bg_shapehouse.png,bg_shapehouse,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,2509995
-bg_stargoal.png,bg_stargoal,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,2391207
-char_felfel_celebrate.png,char_felfel_celebrate,Felfel pose,341,512,RGBA,Real alpha,57% clear,READY,none,Import as-is.,245149
-char_felfel_count.png,char_felfel_count,Felfel pose,341,512,RGBA,Real alpha,58% clear,READY,none,Import as-is.,252302
-char_felfel_hold_frame.png,char_felfel_hold_frame,Felfel pose,341,512,RGBA,Real alpha,63% clear,READY,none,Import as-is.,241690
-char_felfel_idle.png,char_felfel_idle,Felfel pose,1024,1536,RGBA,Real alpha,64% clear,READY,none,Import as-is.,1989541
-char_felfel_oops.png,char_felfel_oops,Felfel pose,341,512,RGBA,Real alpha,60% clear,READY,none,Import as-is.,242392
-char_felfel_point_left.png,char_felfel_point_left,Felfel pose,341,512,RGBA,Real alpha,57% clear,READY,none,Import as-is.,251139
-char_felfel_think.png,char_felfel_think,Felfel pose,341,512,RGBA,Real alpha,61% clear,READY,none,Import as-is.,241336
-char_felfel_walk_a.png,char_felfel_walk_a,Felfel pose,341,512,RGBA,Real alpha,61% clear,READY,none,Import as-is.,240801
-char_felfel_walk_b.png,char_felfel_walk_b,Felfel pose,341,512,RGBA,Real alpha,61% clear,READY,none,Import as-is.,243430
-char_felfel_wave.png,char_felfel_wave,Felfel pose,341,512,RGBA,Real alpha,58% clear,READY,none,Import as-is.,249028
-char_mishmish_sit.png,char_mishmish_sit,Mishmish pose,512,512,RGBA,Real alpha,50% clear,REPAIR,Opaque content touches 7% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,367045
-char_mishmish_stretch.png,char_mishmish_stretch,Mishmish pose,512,512,RGBA,Real alpha,48% clear,REPAIR,Opaque content touches 9% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,369530
-char_nawwara_bounce.png,char_nawwara_bounce,Nawwara pose,512,512,RGBA,Real alpha,64% clear,READY,none,Import as-is.,341173
-char_nawwara_float.png,char_nawwara_float,Nawwara pose,512,512,RGBA,Real alpha,66% clear,READY,none,Import as-is.,329322
-char_nawwara_glow.png,char_nawwara_glow,Nawwara pose,512,512,RGBA,Real alpha,54% clear,REPAIR,Opaque content touches 6% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,372774
-char_nawwara_tilt.png,char_nawwara_tilt,Nawwara pose,512,512,RGBA,Real alpha,68% clear,READY,none,Import as-is.,319394
-keyart_world_style.png,keyart_world_style,Style reference (not a runtime asset),1536,1024,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,2582302
-keyart_world_style_v2.png,keyart_world_style_v2,Style reference (not a runtime asset),1536,1024,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,2539529
-map_district_lanternlake.png,map_district_lanternlake,Home map district marker,1254,1254,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,1656025
-map_district_numbergarden.png,map_district_numbergarden,Home map district marker,1254,1254,RGBA,Real alpha,52% clear,READY,none,Import as-is.,2046084
-map_district_shapehouse.png,map_district_shapehouse,Home map district marker,1254,1254,RGBA,Real alpha,50% clear,READY,none,Import as-is.,1701882
-map_district_soundforest.png,map_district_soundforest,Home map district marker,1254,1254,RGBA,Real alpha,36% clear,READY,none,Import as-is.,2405100
-map_district_stargoal.png,map_district_stargoal,Home map district marker,1254,1254,RGBA,Real alpha,79% clear,BLOCKED,CONTENT MISMATCH: Shows the same lantern arch as prop_sg_goal; not a distinct star-field district.,Pixels do not depict the named subject. Needs the correct source render.,1295090
-map_fg_leaves_left.png,map_fg_leaves_left,Home map layer,418,418,RGB,Opaque scene,none,BLOCKED,"CONTENT MISMATCH: Shows a full waterfall scene, not a foreground leaf overlay.; FRAMING: Black letterbox bar at top.",Pixels do not depict the named subject. Needs the correct source render.,229469
-map_path_stone.png,map_path_stone,Home map layer,1254,1254,RGB,PAINTED checkerboard,none,BLOCKED,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel; CONTENT MISMATCH: A single stone island, not a tileable or repeatable path segment.",Pixels do not depict the named subject. Needs the correct source render.,1265760
-prop_ng_apple_a.png,prop_ng_apple_a,Number Garden prop,418,418,RGBA,Real alpha,63% clear,READY,none,Import as-is.,145204
-prop_ng_apple_b.png,prop_ng_apple_b,Number Garden prop,418,418,RGB,Opaque scene,none,BLOCKED,"CONTENT MISMATCH: Shows a flowering leaf bush, not a second apple.",Pixels do not depict the named subject. Needs the correct source render.,224983
-prop_ng_basket.png,prop_ng_basket,Number Garden prop,418,418,RGBA,Real alpha,58% clear,READY,none,Import as-is.,187900
-prop_ng_berry.png,prop_ng_berry,Number Garden prop,418,418,RGBA,Real alpha,71% clear,READY,none,Import as-is.,139651
-prop_ng_channel.png,prop_ng_channel,Number Garden prop,418,418,RGB,Opaque scene,none,BLOCKED,"CONTENT MISMATCH: Shows an apple, not a watering channel. Content appears swapped with prop_ng_apple_b.; FRAMING: Slivers of two neighbouring images on the top edge.",Pixels do not depict the named subject. Needs the correct source render.,169751
-prop_ng_firefly.png,prop_ng_firefly,Number Garden prop,418,418,RGBA,Real alpha,70% clear,READY,none,Import as-is.,150206
-prop_ng_flower.png,prop_ng_flower,Number Garden prop,418,418,RGBA,Real alpha,64% clear,READY,none,Import as-is.,166976
-prop_ng_gate_closed.png,prop_ng_gate_closed,Number Garden prop,418,418,RGBA,Real alpha,43% clear,READY,none,Import as-is.,240559
-prop_ng_gate_open.png,prop_ng_gate_open,Number Garden prop,1254,1254,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,1602232
-prop_ng_ladybug.png,prop_ng_ladybug,Number Garden prop,418,418,RGBA,Real alpha,76% clear,REPAIR,Dark halo left by a rough alpha matte,Re-crop / clean the alpha matte. Pixels unchanged.,111269
-prop_ng_plaque.png,prop_ng_plaque,Number Garden prop,418,418,RGBA,Real alpha,54% clear,READY,none,Import as-is.,210440
-prop_ng_snail.png,prop_ng_snail,Number Garden prop,418,418,RGBA,Real alpha,70% clear,READY,none,Import as-is.,134746
-prop_sg_cloud_night.png,prop_sg_cloud_night,Star Goal prop,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,112806
-prop_sg_goal.png,prop_sg_goal,Star Goal prop,418,418,RGBA,Real alpha,59% clear,REPAIR,Opaque content touches 17% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,220024
-prop_sg_moon.png,prop_sg_moon,Star Goal prop,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,97228
-prop_sg_savepad.png,prop_sg_savepad,Star Goal prop,418,418,RGBA,Real alpha,56% clear,REPAIR,Opaque content touches 17% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,180867
-prop_sg_skystar_big.png,prop_sg_skystar_big,Star Goal prop,418,418,RGBA,Real alpha,76% clear,REPAIR,Opaque content touches 17% of frame edge; FRAMING: Leaf slivers from a neighbouring image on the top edge.,Re-crop / clean the alpha matte. Pixels unchanged.,129679
-prop_sg_skystar_small.png,prop_sg_skystar_small,Star Goal prop,418,418,RGBA,Real alpha,84% clear,REPAIR,Opaque content touches 10% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,92692
-prop_sg_starball.png,prop_sg_starball,Star Goal prop,418,418,RGBA,Real alpha,51% clear,REPAIR,Opaque content touches 10% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,199303
-prop_sh_bunting.png,prop_sh_bunting,Shape House prop,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,98847
-prop_sh_house.png,prop_sh_house,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,204401
-prop_sh_lantern.png,prop_sh_lantern,Shape House prop,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,114295
-prop_sh_outline_circle.png,prop_sh_outline_circle,Shape House prop,418,418,RGB,Opaque scene,none,BLOCKED,"CONTENT MISMATCH: Shows a stone path over water, not a circle outline.",Pixels do not depict the named subject. Needs the correct source render.,189260
-prop_sh_outline_rect.png,prop_sh_outline_rect,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: Sliver of a neighbouring image on the left edge.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,142178
-prop_sh_outline_square.png,prop_sh_outline_square,Shape House prop,418,418,RGB,Baked black,none,BLOCKED,Opaque black background baked in; no alpha channel; CONTENT MISMATCH: Frame contains two objects (a circle wreath and a partial square).,Pixels do not depict the named subject. Needs the correct source render.,157731
-prop_sh_outline_star.png,prop_sh_outline_star,Shape House prop,362,362,RGB,Baked black,none,BLOCKED,"Opaque black background baked in; no alpha channel; CONTENT MISMATCH: Shows a FILLED star, not an outline; near-duplicate of prop_sh_shape_star.",Pixels do not depict the named subject. Needs the correct source render.,112884
-prop_sh_outline_triangle.png,prop_sh_outline_triangle,Shape House prop,418,418,RGB,Baked black,none,BLOCKED,Opaque black background baked in; no alpha channel; CONTENT MISMATCH: Frame contains two objects (a square and a triangle).,Pixels do not depict the named subject. Needs the correct source render.,154162
-prop_sh_shape_circle.png,prop_sh_shape_circle,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: Sliver of a neighbouring image on the left edge.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,131160
-prop_sh_shape_rect.png,prop_sh_shape_rect,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: Sliver of a neighbouring image on the top edge.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,122995
-prop_sh_shape_square.png,prop_sh_shape_square,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: Sliver of a neighbouring image on the top edge.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,113805
-prop_sh_shape_star.png,prop_sh_shape_star,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,129299
-prop_sh_shape_triangle.png,prop_sh_shape_triangle,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: Sliver of a neighbouring image on the top edge.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,134322
-prop_sh_windmill.png,prop_sh_windmill,Shape House prop,418,418,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,156934
-seed_stage_1.png,seed_stage_1,Wonder Seed growth stage,512,512,RGBA,Real alpha,62% clear,REPAIR,Dark olive vignette blob retained around subject (touches 17% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,231121
-seed_stage_2.png,seed_stage_2,Wonder Seed growth stage,512,512,RGBA,Real alpha,41% clear,REPAIR,Dark olive vignette blob retained around subject (touches 19% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,278252
-seed_stage_3.png,seed_stage_3,Wonder Seed growth stage,512,512,RGBA,Real alpha,36% clear,REPAIR,Dark olive vignette blob retained around subject (touches 33% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,296378
-seed_stage_4.png,seed_stage_4,Wonder Seed growth stage,512,512,RGBA,Real alpha,21% clear,REPAIR,Dark olive vignette blob retained around subject (touches 34% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,348180
-seed_stage_5.png,seed_stage_5,Wonder Seed growth stage,512,512,RGBA,Real alpha,11% clear,REPAIR,Dark olive vignette blob retained around subject (touches 59% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,378809
-seed_stage_6.png,seed_stage_6,Wonder Seed growth stage,512,512,RGBA,Real alpha,7% clear,REPAIR,Dark olive vignette blob retained around subject (touches 73% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,387147
-sheet_felfel_character.png,sheet_felfel_character,Character reference sheet (not a runtime asset),1536,1024,RGB,Baked white,none,REFERENCE,Opaque white background baked in; no alpha channel,Keep as reference art; not shipped in a scene.,1958296
-sheet_mishmish_cat.png,sheet_mishmish_cat,Character reference sheet (not a runtime asset),1254,1254,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,1619867
-sheet_nawwara_companion.png,sheet_nawwara_companion,Character reference sheet (not a runtime asset),1254,1254,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,1827210
-ui_btn_close.png,ui_btn_close,UI button,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,127943
-ui_btn_home.png,ui_btn_home,UI button,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,175094
+bg_home_midground.png,bg_home_midground,Scene backdrop,418,418,RGB,Opaque scene,none,BLOCKED,"CONTENT MISMATCH: Shows a complete hill/house/path scene, not a separable midground layer.; FRAMING: Black letterbox bars top and bottom.",Pixels do not depict the named subject. Needs the correct source render.,248334
+bg_home_sky.png,bg_home_sky,Scene backdrop,1536,442,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,608114
+bg_numbergarden.png,bg_numbergarden,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,2689496
+bg_parentzone.png,bg_parentzone,Scene backdrop,418,418,RGB,Opaque scene,none,BLOCKED,CONTENT MISMATCH: Frame contains two unrelated images divided by a black bar.; FRAMING: Black divider bar; two images in one frame.,Pixels do not depict the named subject. Needs the correct source render.,237506
+bg_results.png,bg_results,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,1712165
+bg_shapehouse.png,bg_shapehouse,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,2343663
+bg_stargoal.png,bg_stargoal,Scene backdrop,1536,1024,RGB,Opaque scene,none,REPAIR,none,Extract an alpha channel from the existing pixels (no repainting).,2225391
+char_felfel_celebrate.png,char_felfel_celebrate,Felfel pose,296,505,RGBA,Real alpha,50% clear,READY,none,Import as-is.,217004
+char_felfel_count.png,char_felfel_count,Felfel pose,246,507,RGBA,Real alpha,42% clear,READY,none,Import as-is.,203101
+char_felfel_hold_frame.png,char_felfel_hold_frame,Felfel pose,245,489,RGBA,Real alpha,46% clear,READY,none,Import as-is.,188862
+char_felfel_idle.png,char_felfel_idle,Felfel pose,612,1461,RGBA,Real alpha,37% clear,READY,none,Import as-is.,1386422
+char_felfel_oops.png,char_felfel_oops,Felfel pose,239,512,RGBA,Real alpha,44% clear,READY,none,Import as-is.,191568
+char_felfel_point_left.png,char_felfel_point_left,Felfel pose,336,504,RGBA,Real alpha,56% clear,READY,none,Import as-is.,239739
+char_felfel_think.png,char_felfel_think,Felfel pose,236,503,RGBA,Real alpha,43% clear,READY,none,Import as-is.,187585
+char_felfel_walk_a.png,char_felfel_walk_a,Felfel pose,275,467,RGBA,Real alpha,47% clear,READY,none,Import as-is.,196943
+char_felfel_walk_b.png,char_felfel_walk_b,Felfel pose,284,477,RGBA,Real alpha,50% clear,READY,none,Import as-is.,204780
+char_felfel_wave.png,char_felfel_wave,Felfel pose,277,512,RGBA,Real alpha,48% clear,READY,none,Import as-is.,214920
+char_mishmish_sit.png,char_mishmish_sit,Mishmish pose,461,480,RGBA,Real alpha,41% clear,REPAIR,Opaque content touches 8% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,325133
+char_mishmish_stretch.png,char_mishmish_stretch,Mishmish pose,464,492,RGBA,Real alpha,40% clear,REPAIR,Opaque content touches 9% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,331091
+char_nawwara_bounce.png,char_nawwara_bounce,Nawwara pose,448,476,RGBA,Real alpha,55% clear,READY,none,Import as-is.,291087
+char_nawwara_float.png,char_nawwara_float,Nawwara pose,483,432,RGBA,Real alpha,57% clear,READY,none,Import as-is.,279050
+char_nawwara_glow.png,char_nawwara_glow,Nawwara pose,481,502,RGBA,Real alpha,50% clear,REPAIR,Opaque content touches 7% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,346271
+char_nawwara_tilt.png,char_nawwara_tilt,Nawwara pose,442,373,RGBA,Real alpha,49% clear,READY,none,Import as-is.,240855
+keyart_world_style.png,keyart_world_style,Style reference (not a runtime asset),1536,1024,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,2426887
+keyart_world_style_v2.png,keyart_world_style_v2,Style reference (not a runtime asset),1536,1024,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,2374828
+map_district_lanternlake.png,map_district_lanternlake,Home map district marker,1107,757,RGBA,Real alpha,24% clear,READY,none,Import as-is.,1432536
+map_district_numbergarden.png,map_district_numbergarden,Home map district marker,1096,962,RGBA,Real alpha,28% clear,READY,none,Import as-is.,1721028
+map_district_shapehouse.png,map_district_shapehouse,Home map district marker,1075,1179,RGBA,Real alpha,38% clear,READY,none,Import as-is.,1651990
+map_district_soundforest.png,map_district_soundforest,Home map district marker,1161,1185,RGBA,Real alpha,27% clear,READY,none,Import as-is.,2354951
+map_district_stargoal.png,map_district_stargoal,Home map district marker,795,922,RGBA,Real alpha,54% clear,BLOCKED,CONTENT MISMATCH: Shows the same lantern arch as prop_sg_goal; not a distinct star-field district.,Pixels do not depict the named subject. Needs the correct source render.,803539
+map_fg_leaves_left.png,map_fg_leaves_left,Home map layer,400,334,RGBA,Real alpha,1% clear,BLOCKED,"Opaque content touches 49% of frame edge; CONTENT MISMATCH: Shows a full waterfall scene, not a foreground leaf overlay.; FRAMING: Black letterbox bar at top.",Pixels do not depict the named subject. Needs the correct source render.,231637
+map_path_stone.png,map_path_stone,Home map layer,1001,757,RGBA,Real alpha,23% clear,BLOCKED,"CONTENT MISMATCH: A single stone island, not a tileable or repeatable path segment.",Pixels do not depict the named subject. Needs the correct source render.,915962
+prop_ng_apple_a.png,prop_ng_apple_a,Number Garden prop,283,331,RGBA,Real alpha,31% clear,READY,none,Import as-is.,140581
+prop_ng_apple_b.png,prop_ng_apple_b,Number Garden prop,400,418,RGBA,Real alpha,55% clear,BLOCKED,"Dark halo left by a rough alpha matte; Opaque content touches 29% of frame edge; CONTENT MISMATCH: Shows a flowering leaf bush, not a second apple.",Pixels do not depict the named subject. Needs the correct source render.,262762
+prop_ng_basket.png,prop_ng_basket,Number Garden prop,308,359,RGBA,Real alpha,34% clear,READY,none,Import as-is.,184178
+prop_ng_berry.png,prop_ng_berry,Number Garden prop,284,340,RGBA,Real alpha,47% clear,READY,none,Import as-is.,135242
+prop_ng_channel.png,prop_ng_channel,Number Garden prop,418,342,RGBA,Real alpha,69% clear,BLOCKED,"Opaque content touches 31% of frame edge; CONTENT MISMATCH: Shows an apple, not a watering channel. Content appears swapped with prop_ng_apple_b.; FRAMING: Slivers of two neighbouring images on the top edge.",Pixels do not depict the named subject. Needs the correct source render.,151046
+prop_ng_firefly.png,prop_ng_firefly,Number Garden prop,309,335,RGBA,Real alpha,50% clear,READY,none,Import as-is.,146514
+prop_ng_flower.png,prop_ng_flower,Number Garden prop,304,381,RGBA,Real alpha,46% clear,READY,none,Import as-is.,163025
+prop_ng_gate_closed.png,prop_ng_gate_closed,Number Garden prop,386,327,RGBA,Real alpha,21% clear,READY,none,Import as-is.,237775
+prop_ng_gate_open.png,prop_ng_gate_open,Number Garden prop,1155,974,RGBA,Real alpha,23% clear,READY,none,Import as-is.,1580388
+prop_ng_ladybug.png,prop_ng_ladybug,Number Garden prop,273,316,RGBA,Real alpha,57% clear,REPAIR,Opaque content touches 6% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,105345
+prop_ng_plaque.png,prop_ng_plaque,Number Garden prop,343,384,RGBA,Real alpha,39% clear,REPAIR,Opaque content touches 5% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,206579
+prop_ng_snail.png,prop_ng_snail,Number Garden prop,306,257,RGBA,Real alpha,33% clear,READY,none,Import as-is.,130660
+prop_sg_cloud_night.png,prop_sg_cloud_night,Star Goal prop,362,362,RGBA,Real alpha,75% clear,READY,none,Import as-is.,84903
+prop_sg_goal.png,prop_sg_goal,Star Goal prop,388,370,RGBA,Real alpha,50% clear,REPAIR,Opaque content touches 18% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,216065
+prop_sg_moon.png,prop_sg_moon,Star Goal prop,362,362,RGBA,Real alpha,71% clear,REPAIR,Opaque content touches 6% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,79890
+prop_sg_savepad.png,prop_sg_savepad,Star Goal prop,384,293,RGBA,Real alpha,31% clear,REPAIR,Opaque content touches 21% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,173022
+prop_sg_skystar_big.png,prop_sg_skystar_big,Star Goal prop,290,326,RGBA,Real alpha,62% clear,REPAIR,FRAMING: Leaf slivers from a neighbouring image on the top edge.,Re-crop / clean the alpha matte. Pixels unchanged.,97111
+prop_sg_skystar_small.png,prop_sg_skystar_small,Star Goal prop,256,337,RGBA,Real alpha,68% clear,REPAIR,Opaque content touches 14% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,77700
+prop_sg_starball.png,prop_sg_starball,Star Goal prop,373,355,RGBA,Real alpha,36% clear,REPAIR,Opaque content touches 12% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,193770
+prop_sh_bunting.png,prop_sh_bunting,Shape House prop,328,139,RGBA,Real alpha,65% clear,REPAIR,Dark halo left by a rough alpha matte; Opaque content touches 8% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,62831
+prop_sh_house.png,prop_sh_house,Shape House prop,356,401,RGBA,Real alpha,32% clear,REPAIR,Opaque content touches 24% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,218233
+prop_sh_lantern.png,prop_sh_lantern,Shape House prop,289,259,RGBA,Real alpha,66% clear,REPAIR,Dark halo left by a rough alpha matte; Opaque content touches 8% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,92412
+prop_sh_outline_circle.png,prop_sh_outline_circle,Shape House prop,400,358,RGBA,Real alpha,45% clear,BLOCKED,"Dark halo left by a rough alpha matte; Opaque content touches 35% of frame edge; CONTENT MISMATCH: Shows a stone path over water, not a circle outline.",Pixels do not depict the named subject. Needs the correct source render.,190907
+prop_sh_outline_rect.png,prop_sh_outline_rect,Shape House prop,350,198,RGBA,Real alpha,17% clear,REPAIR,FRAMING: Sliver of a neighbouring image on the left edge.,Re-crop / clean the alpha matte. Pixels unchanged.,86498
+prop_sh_outline_square.png,prop_sh_outline_square,Shape House prop,385,232,RGBA,Real alpha,43% clear,BLOCKED,Dark halo left by a rough alpha matte; CONTENT MISMATCH: Frame contains two objects (a circle wreath and a partial square).,Pixels do not depict the named subject. Needs the correct source render.,121501
+prop_sh_outline_star.png,prop_sh_outline_star,Shape House prop,212,207,RGBA,Real alpha,36% clear,BLOCKED,"CONTENT MISMATCH: Shows a FILLED star, not an outline; near-duplicate of prop_sh_shape_star.",Pixels do not depict the named subject. Needs the correct source render.,72692
+prop_sh_outline_triangle.png,prop_sh_outline_triangle,Shape House prop,418,228,RGBA,Real alpha,56% clear,BLOCKED,Dark halo left by a rough alpha matte; Opaque content touches 9% of frame edge; CONTENT MISMATCH: Frame contains two objects (a square and a triangle).,Pixels do not depict the named subject. Needs the correct source render.,121303
+prop_sh_shape_circle.png,prop_sh_shape_circle,Shape House prop,358,273,RGBA,Real alpha,33% clear,REPAIR,Opaque content touches 15% of frame edge; FRAMING: Sliver of a neighbouring image on the left edge.,Re-crop / clean the alpha matte. Pixels unchanged.,113653
+prop_sh_shape_rect.png,prop_sh_shape_rect,Shape House prop,360,226,RGBA,Real alpha,6% clear,REPAIR,Dark halo left by a rough alpha matte; FRAMING: Sliver of a neighbouring image on the top edge.,Re-crop / clean the alpha matte. Pixels unchanged.,99962
+prop_sh_shape_square.png,prop_sh_shape_square,Shape House prop,272,251,RGBA,Real alpha,4% clear,REPAIR,Opaque content touches 24% of frame edge; FRAMING: Sliver of a neighbouring image on the top edge.,Re-crop / clean the alpha matte. Pixels unchanged.,84703
+prop_sh_shape_star.png,prop_sh_shape_star,Shape House prop,305,295,RGBA,Real alpha,39% clear,READY,none,Import as-is.,109501
+prop_sh_shape_triangle.png,prop_sh_shape_triangle,Shape House prop,318,375,RGBA,Real alpha,54% clear,REPAIR,Opaque content touches 22% of frame edge; FRAMING: Sliver of a neighbouring image on the top edge.,Re-crop / clean the alpha matte. Pixels unchanged.,117541
+prop_sh_windmill.png,prop_sh_windmill,Shape House prop,350,356,RGBA,Real alpha,44% clear,READY,none,Import as-is.,159154
+seed_stage_1.png,seed_stage_1,Wonder Seed growth stage,490,357,RGBA,Real alpha,27% clear,REPAIR,Dark halo left by a rough alpha matte; Dark olive vignette blob retained around subject (touches 24% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,208004
+seed_stage_2.png,seed_stage_2,Wonder Seed growth stage,512,468,RGBA,Real alpha,18% clear,REPAIR,Dark halo left by a rough alpha matte; Dark olive vignette blob retained around subject (touches 30% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,295638
+seed_stage_3.png,seed_stage_3,Wonder Seed growth stage,512,512,RGBA,Real alpha,22% clear,REPAIR,Dark halo left by a rough alpha matte; Dark olive vignette blob retained around subject (touches 45% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,332385
+seed_stage_4.png,seed_stage_4,Wonder Seed growth stage,512,512,RGBA,Real alpha,6% clear,REPAIR,Dark halo left by a rough alpha matte; Dark olive vignette blob retained around subject (touches 68% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,386848
+seed_stage_5.png,seed_stage_5,Wonder Seed growth stage,512,512,RGBA,Real alpha,3% clear,REPAIR,Dark halo left by a rough alpha matte; Dark olive vignette blob retained around subject (touches 82% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,412504
+seed_stage_6.png,seed_stage_6,Wonder Seed growth stage,512,512,RGBA,Real alpha,2% clear,REPAIR,Dark halo left by a rough alpha matte; Dark olive vignette blob retained around subject (touches 86% of frame edge),Re-crop / clean the alpha matte. Pixels unchanged.,411803
+sheet_felfel_character.png,sheet_felfel_character,Character reference sheet (not a runtime asset),1536,1024,RGB,Baked white,none,REFERENCE,Opaque white background baked in; no alpha channel,Keep as reference art; not shipped in a scene.,1725152
+sheet_mishmish_cat.png,sheet_mishmish_cat,Character reference sheet (not a runtime asset),1254,1254,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,1520496
+sheet_nawwara_companion.png,sheet_nawwara_companion,Character reference sheet (not a runtime asset),1254,1254,RGB,Opaque scene,none,REFERENCE,none,Keep as reference art; not shipped in a scene.,1731756
+ui_btn_close.png,ui_btn_close,UI button,214,214,RGBA,Real alpha,23% clear,READY,none,Import as-is.,86725
+ui_btn_home.png,ui_btn_home,UI button,288,282,RGBA,Real alpha,26% clear,READY,none,Import as-is.,163769
 ui_btn_home_pressed.png,ui_btn_home_pressed,UI button,377,836,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: 377x836 strip: icon squeezed between black bars. Not a pressed-state variant.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,221855
-ui_btn_parent_lock.png,ui_btn_parent_lock,UI button,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,137823
-ui_btn_pause.png,ui_btn_pause,UI button,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,153802
+ui_btn_parent_lock.png,ui_btn_parent_lock,UI button,234,221,RGBA,Real alpha,29% clear,READY,none,Import as-is.,101503
+ui_btn_pause.png,ui_btn_pause,UI button,283,275,RGBA,Real alpha,27% clear,READY,none,Import as-is.,137886
 ui_btn_pause_pressed.png,ui_btn_pause_pressed,UI button,377,836,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: 377x836 strip: icon squeezed between black bars. Not a pressed-state variant.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,194569
-ui_btn_play_sunflower.png,ui_btn_play_sunflower,UI button,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,182851
+ui_btn_play_sunflower.png,ui_btn_play_sunflower,UI button,340,337,RGBA,Real alpha,29% clear,READY,none,Import as-is.,195852
 ui_btn_play_sunflower_pressed.png,ui_btn_play_sunflower_pressed,UI button,377,836,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: 377x836 strip: icon squeezed between black bars. Not a pressed-state variant.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,207136
-ui_btn_replay.png,ui_btn_replay,UI button,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,165913
+ui_btn_replay.png,ui_btn_replay,UI button,282,280,RGBA,Real alpha,25% clear,READY,none,Import as-is.,150682
 ui_btn_replay_pressed.png,ui_btn_replay_pressed,UI button,377,836,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: 377x836 strip: icon squeezed between black bars. Not a pressed-state variant.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,202427
-ui_btn_speaker.png,ui_btn_speaker,UI button,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,161829
+ui_btn_speaker.png,ui_btn_speaker,UI button,288,283,RGBA,Real alpha,28% clear,READY,none,Import as-is.,148549
 ui_btn_speaker_pressed.png,ui_btn_speaker_pressed,UI button,373,836,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel; FRAMING: 373x836 strip: icon squeezed between black bars. Not a pressed-state variant.,Extract an alpha channel from the existing pixels (no repainting). Re-crop to the subject.,193296
-ui_icon_band_adventurers.png,ui_icon_band_adventurers,UI icon,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,103348
-ui_icon_band_buds.png,ui_icon_band_buds,UI icon,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,91718
-ui_icon_band_explorers.png,ui_icon_band_explorers,UI icon,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,123529
-ui_icon_seed.png,ui_icon_seed,UI icon,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,117627
-ui_icon_star.png,ui_icon_star,UI icon,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,118040
-ui_panel_frame.png,ui_panel_frame,UI panel,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,143449
-ui_panel_small.png,ui_panel_small,UI panel,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,133033
-ui_slider_knob.png,ui_slider_knob,UI slider part,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,132983
-ui_slider_track.png,ui_slider_track,UI slider part,362,362,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,95442
-ui_toggle_off.png,ui_toggle_off,UI toggle state,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,111644
-ui_toggle_on.png,ui_toggle_on,UI toggle state,362,362,RGB,Baked black,none,REPAIR,Opaque black background baked in; no alpha channel,Extract an alpha channel from the existing pixels (no repainting).,114292
-vfx_glow_ring.png,vfx_glow_ring,VFX particle,418,418,RGBA,Real alpha,52% clear,READY,none,Import as-is.,212830
-vfx_glowdot.png,vfx_glowdot,VFX particle,418,418,RGBA,Real alpha,84% clear,READY,none,Import as-is.,77859
-vfx_leaf.png,vfx_leaf,VFX particle,887,887,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,490589
-vfx_petal.png,vfx_petal,VFX particle,418,418,RGBA,Real alpha,86% clear,READY,none,Import as-is.,65419
-vfx_poof.png,vfx_poof,VFX particle,887,887,RGB,PAINTED checkerboard,none,REPAIR,"Transparency checkerboard is PAINTED PIXELS, not an alpha channel",Extract an alpha channel from the existing pixels (no repainting).,511257
-vfx_sparkle.png,vfx_sparkle,VFX particle,418,418,RGBA,Real alpha,64% clear,REPAIR,Opaque content touches 17% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,176293
+ui_icon_band_adventurers.png,ui_icon_band_adventurers,UI icon,193,202,RGBA,Real alpha,53% clear,REPAIR,Dark halo left by a rough alpha matte,Re-crop / clean the alpha matte. Pixels unchanged.,59160
+ui_icon_band_buds.png,ui_icon_band_buds,UI icon,260,163,RGBA,Real alpha,70% clear,READY,none,Import as-is.,49254
+ui_icon_band_explorers.png,ui_icon_band_explorers,UI icon,197,239,RGBA,Real alpha,31% clear,REPAIR,Dark halo left by a rough alpha matte,Re-crop / clean the alpha matte. Pixels unchanged.,84914
+ui_icon_seed.png,ui_icon_seed,UI icon,235,255,RGBA,Real alpha,43% clear,READY,none,Import as-is.,91871
+ui_icon_star.png,ui_icon_star,UI icon,327,241,RGBA,Real alpha,59% clear,READY,none,Import as-is.,99639
+ui_panel_frame.png,ui_panel_frame,UI panel,339,244,RGBA,Real alpha,7% clear,READY,none,Import as-is.,129572
+ui_panel_small.png,ui_panel_small,UI panel,255,310,RGBA,Real alpha,36% clear,READY,none,Import as-is.,114524
+ui_slider_knob.png,ui_slider_knob,UI slider part,228,234,RGBA,Real alpha,25% clear,READY,none,Import as-is.,100963
+ui_slider_track.png,ui_slider_track,UI slider part,342,87,RGBA,Real alpha,61% clear,READY,none,Import as-is.,45753
+ui_toggle_off.png,ui_toggle_off,UI toggle state,285,151,RGBA,Real alpha,18% clear,REPAIR,Dark halo left by a rough alpha matte,Re-crop / clean the alpha matte. Pixels unchanged.,69657
+ui_toggle_on.png,ui_toggle_on,UI toggle state,289,152,RGBA,Real alpha,20% clear,REPAIR,Dark halo left by a rough alpha matte,Re-crop / clean the alpha matte. Pixels unchanged.,72186
+vfx_glow_ring.png,vfx_glow_ring,VFX particle,377,374,RGBA,Real alpha,41% clear,READY,none,Import as-is.,206637
+vfx_glowdot.png,vfx_glowdot,VFX particle,197,200,RGBA,Real alpha,31% clear,READY,none,Import as-is.,64809
+vfx_leaf.png,vfx_leaf,VFX particle,277,359,RGBA,Real alpha,48% clear,READY,none,Import as-is.,114299
+vfx_petal.png,vfx_petal,VFX particle,181,215,RGBA,Real alpha,38% clear,READY,none,Import as-is.,53303
+vfx_poof.png,vfx_poof,VFX particle,638,393,RGBA,Real alpha,47% clear,READY,none,Import as-is.,260827
+vfx_sparkle.png,vfx_sparkle,VFX particle,316,411,RGBA,Real alpha,51% clear,REPAIR,Opaque content touches 20% of frame edge,Re-crop / clean the alpha matte. Pixels unchanged.,166700

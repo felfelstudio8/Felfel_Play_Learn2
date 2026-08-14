@@ -1,0 +1,405 @@
+{
+  "bg_home_midground": {
+    "mode": "opaque"
+  },
+  "bg_home_sky": {
+    "mode": "opaque"
+  },
+  "bg_numbergarden": {
+    "mode": "opaque"
+  },
+  "bg_parentzone": {
+    "mode": "opaque"
+  },
+  "bg_results": {
+    "mode": "opaque"
+  },
+  "bg_shapehouse": {
+    "mode": "opaque"
+  },
+  "bg_stargoal": {
+    "mode": "opaque"
+  },
+  "char_felfel_celebrate": {
+    "mode": "keep"
+  },
+  "char_felfel_count": {
+    "mode": "keep"
+  },
+  "char_felfel_hold_frame": {
+    "mode": "keep"
+  },
+  "char_felfel_idle": {
+    "mode": "keep"
+  },
+  "char_felfel_oops": {
+    "mode": "keep"
+  },
+  "char_felfel_point_left": {
+    "mode": "keep"
+  },
+  "char_felfel_think": {
+    "mode": "keep"
+  },
+  "char_felfel_walk_a": {
+    "mode": "keep"
+  },
+  "char_felfel_walk_b": {
+    "mode": "keep"
+  },
+  "char_felfel_wave": {
+    "mode": "keep"
+  },
+  "char_mishmish_sit": {
+    "mode": "keep",
+    "pre_crop": [
+      0,
+      0,
+      512,
+      500
+    ]
+  },
+  "char_mishmish_stretch": {
+    "mode": "keep",
+    "pre_crop": [
+      0,
+      0,
+      512,
+      500
+    ]
+  },
+  "char_nawwara_bounce": {
+    "mode": "keep"
+  },
+  "char_nawwara_float": {
+    "mode": "keep"
+  },
+  "char_nawwara_glow": {
+    "mode": "keep"
+  },
+  "char_nawwara_tilt": {
+    "mode": "keep"
+  },
+  "keyart_world_style": {
+    "mode": "opaque"
+  },
+  "keyart_world_style_v2": {
+    "mode": "opaque"
+  },
+  "map_district_lanternlake": {
+    "mode": "checker"
+  },
+  "map_district_numbergarden": {
+    "mode": "keep"
+  },
+  "map_district_shapehouse": {
+    "mode": "keep"
+  },
+  "map_district_soundforest": {
+    "mode": "keep"
+  },
+  "map_district_stargoal": {
+    "mode": "keep"
+  },
+  "map_fg_leaves_left": {
+    "mode": "flood"
+  },
+  "map_path_stone": {
+    "mode": "checker"
+  },
+  "prop_ng_apple_a": {
+    "mode": "keep"
+  },
+  "prop_ng_apple_b": {
+    "mode": "flood"
+  },
+  "prop_ng_basket": {
+    "mode": "keep"
+  },
+  "prop_ng_berry": {
+    "mode": "keep"
+  },
+  "prop_ng_channel": {
+    "mode": "flood",
+    "pre_crop": [
+      0,
+      30,
+      418,
+      418
+    ]
+  },
+  "prop_ng_firefly": {
+    "mode": "keep"
+  },
+  "prop_ng_flower": {
+    "mode": "keep"
+  },
+  "prop_ng_gate_closed": {
+    "mode": "keep"
+  },
+  "prop_ng_gate_open": {
+    "mode": "flood"
+  },
+  "prop_ng_ladybug": {
+    "mode": "keep",
+    "strip_halo": true
+  },
+  "prop_ng_plaque": {
+    "mode": "keep"
+  },
+  "prop_ng_snail": {
+    "mode": "keep"
+  },
+  "prop_sg_cloud_night": {
+    "mode": "glow"
+  },
+  "prop_sg_goal": {
+    "mode": "keep"
+  },
+  "prop_sg_moon": {
+    "mode": "glow"
+  },
+  "prop_sg_savepad": {
+    "mode": "keep"
+  },
+  "prop_sg_skystar_big": {
+    "mode": "keep",
+    "pre_crop": [
+      0,
+      34,
+      418,
+      418
+    ]
+  },
+  "prop_sg_skystar_small": {
+    "mode": "keep"
+  },
+  "prop_sg_starball": {
+    "mode": "keep"
+  },
+  "prop_sh_bunting": {
+    "mode": "flood"
+  },
+  "prop_sh_house": {
+    "mode": "flood"
+  },
+  "prop_sh_lantern": {
+    "mode": "flood",
+    "pre_crop": [
+      22,
+      0,
+      362,
+      362
+    ]
+  },
+  "prop_sh_outline_circle": {
+    "mode": "flood"
+  },
+  "prop_sh_outline_rect": {
+    "mode": "flood",
+    "pre_crop": [
+      26,
+      0,
+      418,
+      418
+    ]
+  },
+  "prop_sh_outline_square": {
+    "mode": "flood"
+  },
+  "prop_sh_outline_star": {
+    "mode": "flood"
+  },
+  "prop_sh_outline_triangle": {
+    "mode": "flood"
+  },
+  "prop_sh_shape_circle": {
+    "mode": "flood",
+    "pre_crop": [
+      26,
+      0,
+      418,
+      418
+    ]
+  },
+  "prop_sh_shape_rect": {
+    "mode": "flood",
+    "pre_crop": [
+      0,
+      24,
+      418,
+      418
+    ]
+  },
+  "prop_sh_shape_square": {
+    "mode": "flood",
+    "pre_crop": [
+      0,
+      24,
+      418,
+      418
+    ]
+  },
+  "prop_sh_shape_star": {
+    "mode": "flood",
+    "pre_crop": [
+      0,
+      24,
+      418,
+      418
+    ]
+  },
+  "prop_sh_shape_triangle": {
+    "mode": "flood",
+    "pre_crop": [
+      0,
+      24,
+      418,
+      418
+    ]
+  },
+  "prop_sh_windmill": {
+    "mode": "flood"
+  },
+  "seed_stage_1": {
+    "mode": "vignette",
+    "solid_above": 0.5,
+    "clear_below": 0.14
+  },
+  "seed_stage_2": {
+    "mode": "vignette",
+    "solid_above": 0.5,
+    "clear_below": 0.14
+  },
+  "seed_stage_3": {
+    "mode": "vignette",
+    "solid_above": 0.5,
+    "clear_below": 0.14
+  },
+  "seed_stage_4": {
+    "mode": "vignette",
+    "solid_above": 0.5,
+    "clear_below": 0.14
+  },
+  "seed_stage_5": {
+    "mode": "vignette",
+    "solid_above": 0.5,
+    "clear_below": 0.14
+  },
+  "seed_stage_6": {
+    "mode": "vignette",
+    "solid_above": 0.5,
+    "clear_below": 0.14
+  },
+  "sheet_felfel_character": {
+    "mode": "opaque"
+  },
+  "sheet_mishmish_cat": {
+    "mode": "opaque"
+  },
+  "sheet_nawwara_companion": {
+    "mode": "opaque"
+  },
+  "ui_btn_close": {
+    "mode": "flood"
+  },
+  "ui_btn_home": {
+    "mode": "checker"
+  },
+  "ui_btn_home_pressed": {
+    "mode": "skip",
+    "reason": "contact-sheet strip, not a pressed-state variant"
+  },
+  "ui_btn_parent_lock": {
+    "mode": "checker"
+  },
+  "ui_btn_pause": {
+    "mode": "checker"
+  },
+  "ui_btn_pause_pressed": {
+    "mode": "skip",
+    "reason": "contact-sheet strip, not a pressed-state variant"
+  },
+  "ui_btn_play_sunflower": {
+    "mode": "checker"
+  },
+  "ui_btn_play_sunflower_pressed": {
+    "mode": "skip",
+    "reason": "contact-sheet strip, not a pressed-state variant"
+  },
+  "ui_btn_replay": {
+    "mode": "checker"
+  },
+  "ui_btn_replay_pressed": {
+    "mode": "skip",
+    "reason": "contact-sheet strip, not a pressed-state variant"
+  },
+  "ui_btn_speaker": {
+    "mode": "checker"
+  },
+  "ui_btn_speaker_pressed": {
+    "mode": "skip",
+    "reason": "contact-sheet strip, not a pressed-state variant"
+  },
+  "ui_icon_band_adventurers": {
+    "mode": "flood"
+  },
+  "ui_icon_band_buds": {
+    "mode": "flood"
+  },
+  "ui_icon_band_explorers": {
+    "mode": "flood"
+  },
+  "ui_icon_seed": {
+    "mode": "checker",
+    "floor": 0.02,
+    "knee": 0.1
+  },
+  "ui_icon_star": {
+    "mode": "checker"
+  },
+  "ui_panel_frame": {
+    "mode": "checker",
+    "floor": 0.03,
+    "knee": 0.14
+  },
+  "ui_panel_small": {
+    "mode": "flood"
+  },
+  "ui_slider_knob": {
+    "mode": "checker"
+  },
+  "ui_slider_track": {
+    "mode": "checker"
+  },
+  "ui_toggle_off": {
+    "mode": "flood"
+  },
+  "ui_toggle_on": {
+    "mode": "flood",
+    "pre_crop": [
+      0,
+      26,
+      362,
+      362
+    ]
+  },
+  "vfx_glow_ring": {
+    "mode": "keep"
+  },
+  "vfx_glowdot": {
+    "mode": "keep"
+  },
+  "vfx_leaf": {
+    "mode": "checker"
+  },
+  "vfx_petal": {
+    "mode": "keep"
+  },
+  "vfx_poof": {
+    "mode": "checker"
+  },
+  "vfx_sparkle": {
+    "mode": "keep"
+  }
+}
