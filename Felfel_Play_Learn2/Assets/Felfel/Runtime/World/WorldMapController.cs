@@ -95,6 +95,7 @@ namespace Felfel.World
                 return;
             }
 
+            TodaysAdventure.Clear();
             if (AudioService.Instance != null) AudioService.Instance.PlaySfx(Sfx.ButtonPress);
             if (SceneFlow.Instance != null) SceneFlow.Instance.Go(def.sceneName);
         }
@@ -118,19 +119,18 @@ namespace Felfel.World
             yield return new WaitForSeconds(0.4f);
         }
 
-        /// <summary>Called by the big sunflower button: today's adventure, chosen for the child.</summary>
+        /// <summary>
+        /// The big sunflower: Today's Little Adventure. It is one option among four - the three
+        /// district markers stay equally reachable, so this never funnels the child.
+        /// </summary>
         public void PlayTodaysAdventure()
         {
-            string next = SaveSystem.Data.recommendedNext;
-            AdventureId id = AdventureId.NumberGarden;
-            if (next == "shapeHouse") id = AdventureId.ShapeHouse;
-            else if (next == "starGoal") id = AdventureId.StarGoal;
-
-            DistrictDefinition def = map != null ? map.Get(id) : null;
-            if (def == null || string.IsNullOrEmpty(def.sceneName)) return;
+            TodaysAdventure.Begin();
+            string scene = TodaysAdventure.CurrentScene();
+            if (string.IsNullOrEmpty(scene) || scene == SceneNames.HomeWorld) return;
 
             if (AudioService.Instance != null) AudioService.Instance.PlaySfx(Sfx.ButtonPress);
-            if (SceneFlow.Instance != null) SceneFlow.Instance.Go(def.sceneName);
+            if (SceneFlow.Instance != null) SceneFlow.Instance.Go(scene);
         }
 
         private void OnDestroy()

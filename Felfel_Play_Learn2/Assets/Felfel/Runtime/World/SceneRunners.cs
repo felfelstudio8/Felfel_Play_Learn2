@@ -101,7 +101,8 @@ namespace Felfel.World
             }
 
             if (AudioService.Instance != null) AudioService.Instance.PlayVoice("sg.start");
-            _controller.BeginSession();
+            if (RestNudge.Instance != null) RestNudge.Instance.BeginPlay();
+            _controller.BeginSession(TodaysAdventure.SecondsFor(AdventureId.StarGoal, 0f));
         }
 
         private void OnFinished(int starsRestored)
@@ -120,7 +121,10 @@ namespace Felfel.World
                 growthStageAfter = SaveSystem.Data.gardenGrowthStage,
             };
 
-            if (SceneFlow.Instance != null) SceneFlow.Instance.Go(SceneNames.Results);
+            if (RestNudge.Instance != null) RestNudge.Instance.EndPlay();
+            string next = TodaysAdventure.IsActive ? TodaysAdventure.Advance() : null;
+            string target = string.IsNullOrEmpty(next) ? SceneNames.Results : next;
+            if (SceneFlow.Instance != null) SceneFlow.Instance.Go(target);
         }
 
         private void OnDestroy()
@@ -232,6 +236,7 @@ namespace Felfel.World
                 _interactive = false;
                 if (AudioService.Instance != null) AudioService.Instance.PlaySfx(Sfx.ButtonPress);
                 Tween.Punch(homeButton.transform, 0.14f, 0.24f);
+                TodaysAdventure.Clear();
                 if (SceneFlow.Instance != null) SceneFlow.Instance.Go(SceneNames.HomeWorld);
             }
         }

@@ -19,6 +19,10 @@ namespace Felfel.Modules.Shared
         [SerializeField] private ChoiceTargetTag sideTag;
         [SerializeField] private SpriteRenderer highlightRing;
 
+        [Tooltip("Solid rim shown only in high-contrast mode. A shape cue, not a colour cue, "
+               + "and applied to both targets identically so it never encodes correctness.")]
+        [SerializeField] private SpriteRenderer contrastRim;
+
         private Vector3 _baseScale;
         private TweenHandle _idle;
 
@@ -37,7 +41,21 @@ namespace Felfel.Modules.Shared
             if (sideTag == null) sideTag = GetComponent<ChoiceTargetTag>();
             _baseScale = transform.localScale;
             SetHighlight(false);
+            ApplyContrast();
         }
+
+        private void OnEnable() { Settings.Changed += ApplyContrast; ApplyContrast(); }
+        private void OnDisable() { Settings.Changed -= ApplyContrast; }
+
+        private void ApplyContrast()
+        {
+            if (contrastRim == null) return;
+            bool on = Settings.HighContrast;
+            contrastRim.gameObject.SetActive(on);
+            if (on) contrastRim.color = FelfelPalette.EarthBrown;
+        }
+
+        public SpriteRenderer ContrastRim { get { return contrastRim; } }
 
         public void SetSprite(Sprite s)
         {

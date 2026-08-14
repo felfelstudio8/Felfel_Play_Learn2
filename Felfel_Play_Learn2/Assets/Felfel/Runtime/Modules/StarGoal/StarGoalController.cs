@@ -63,8 +63,12 @@ namespace Felfel.Modules.StarGoal
             _skyStars = new Pool<SpriteRenderer>(skyStarPrefab, skyRoot, 24);
         }
 
-        public void BeginSession()
+        /// <summary>Length override for a Today's Little Adventure segment; 0 uses the config.</summary>
+        private float _sessionSecondsOverride;
+
+        public void BeginSession(float sessionSecondsOverride = 0f)
         {
+            _sessionSecondsOverride = sessionSecondsOverride;
             StartCoroutine(RunSession());
         }
 
@@ -72,14 +76,15 @@ namespace Felfel.Modules.StarGoal
         {
             if (input != null) input.ChoiceMade += OnChoice;
 
+            float total = _sessionSecondsOverride > 0f ? _sessionSecondsOverride : config.sessionSeconds;
             float elapsed = 0f;
-            while (elapsed < config.sessionSeconds)
+            while (elapsed < total)
             {
-                float progress = elapsed / config.sessionSeconds;
+                float progress = elapsed / total;
                 yield return RunBall(progress);
                 elapsed += config.gapSeconds;
                 yield return new WaitForSeconds(config.gapSeconds);
-                elapsed = Mathf.Min(elapsed + 0.01f, config.sessionSeconds + 1f);
+                elapsed = Mathf.Min(elapsed + 0.01f, total + 1f);
             }
 
             if (input != null)

@@ -51,7 +51,7 @@ namespace Felfel.Modules.Shared
             AdventureProgress progress = Progression.ProgressFor(definition.id);
             ConceptRecorder.Active = new ConceptRecorder(progress);
 
-            BuildSession(band);
+            BuildSession(band, TodaysAdventure.RoundsFor(definition.id, definition.roundsPerSession));
 
             if (AudioService.Instance != null && definition.musicLoop != null)
                 AudioService.Instance.PlayMusic(definition.musicLoop);
@@ -59,16 +59,19 @@ namespace Felfel.Modules.Shared
             engine.Bind(_skin, input);
             engine.RoundFinished += OnRoundFinished;
             engine.SessionFinished += OnSessionFinished;
-            engine.BeginSession(definition.roundsPerSession);
+            if (RestNudge.Instance != null) RestNudge.Instance.BeginPlay();
+
+            // A Today's Little Adventure segment is shorter than a full session.
+            engine.BeginSession(TodaysAdventure.RoundsFor(definition.id, definition.roundsPerSession));
         }
 
-        private void BuildSession(Band band)
+        private void BuildSession(Band band, int roundCount)
         {
             NumberGarden.NumberGardenSkin ng = skinBehaviour as NumberGarden.NumberGardenSkin;
             if (ng != null)
             {
                 List<NumberRound> rounds = RoundSelector.BuildNumberSession(
-                    definition.NumberBankFor(band), definition.roundsPerSession);
+                    definition.NumberBankFor(band), roundCount);
                 ng.Init(rounds, engine);
                 return;
             }
@@ -77,7 +80,7 @@ namespace Felfel.Modules.Shared
             if (sh != null)
             {
                 List<ShapeRound> rounds = RoundSelector.BuildShapeSession(
-                    definition.ShapeBankFor(band), definition.roundsPerSession);
+                    definition.ShapeBankFor(band), roundCount);
                 sh.Init(rounds, engine);
             }
         }
@@ -105,7 +108,13 @@ namespace Felfel.Modules.Shared
             };
 
             ConceptRecorder.Active = null;
-            if (SceneFlow.Instance != null) SceneFlow.Instance.Go(SceneNames.Results);
+            if (RestNudge.Instance != null) RestNudge.Instance.EndPlay();
+
+            // Mid-path segments continue straight into the next one; the recap runs once, at
+            // the end of the whole path, so a five-minute path is one calm arc not three.
+            string next = TodaysAdventure.IsActive ? TodaysAdventure.Advance() : null;
+            string target = string.IsNullOrEmpty(next) ? SceneNames.Results : next;
+            if (SceneFlow.Instance != null) SceneFlow.Instance.Go(target);
         }
 
         private void OnDestroy()

@@ -300,11 +300,21 @@ Two compile errors the stub caught that would have failed in Unity: an ambiguous
 
 - **There is no audio at all.** All 19 voice slots are `Missing`; no music, no SFX. Pacing uses each
   slot's authored fallback duration, so the game plays correctly in silence — but it plays silent.
-- **Today's Little Adventure** assembles nothing yet: the sunflower button routes to the
-  recommended adventure rather than a stitched 5–7 minute path.
-- **The rest nudge** after ~10 continuous minutes is not implemented.
-- **High-contrast mode** stores its setting and is reachable from the parent zone, but no
-  high-contrast art variant set is swapped in yet.
+  This is the largest remaining gap, and it needs a human Arabic voice, not a tool.
 - **The 12 blocked sprites** are still blocked. `bg_home_sky.png` is truncated, so the Home World
   uses `keyart_world_style` as its far layer instead; the four wrong "outline" shapes are unused,
   so Adventurers-band outline rounds present the filled shapes with alpha variation instead.
+- **Nothing has run in Unity.** Every runtime behaviour below the compile line is UNVERIFIED — see §7.
+
+### Closed since the first report
+
+- **Today's Little Adventure** now assembles a real path: `TodaysAdventure` builds a three-segment
+  plan (4 rounds → 45 s Star Goal → 4 rounds, about five to seven minutes), each module chains
+  straight into the next, and the recap runs once at the end so the path is one calm arc. Choosing a
+  district directly, or going Home, clears the path — free choice always wins.
+- **The rest nudge** is implemented in `RestNudge`: ten minutes of *continuous* play, where sitting
+  on the map or backgrounding the app does not accumulate, and ninety seconds idle resets it. It
+  raises an event and blocks nothing.
+- **High-contrast mode** now does something: `HighContrastMode` dims the decorative depth layers and
+  drops a scrim behind the choices, and every `ChoiceTarget` gains a solid dark rim. Both targets are
+  treated identically, so it changes legibility and never meaning.

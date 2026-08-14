@@ -169,6 +169,13 @@ namespace Felfel.EditorTools
             ring.sortingOrder = 19;
             ringGo.SetActive(false);
 
+            GameObject rimGo = FelfelPaths.Child(root, "ContrastRim");
+            SpriteRenderer rim = FelfelPaths.Ensure<SpriteRenderer>(rimGo);
+            rim.sprite = FelfelPaths.Sprite("vfx_glow_ring");
+            rim.sortingOrder = 18;
+            rimGo.transform.localScale = Vector3.one * 1.16f;
+            rimGo.SetActive(false);
+
             BoxCollider2D hit = FelfelPaths.Ensure<BoxCollider2D>(root);
             // Generous default; ChoiceTarget.FitColliderToVisual resizes it to the real art.
             hit.size = new Vector2(2.4f, 2.4f);
@@ -181,6 +188,7 @@ namespace Felfel.EditorTools
             so.FindProperty("hit").objectReferenceValue = hit;
             so.FindProperty("sideTag").objectReferenceValue = tag;
             so.FindProperty("highlightRing").objectReferenceValue = ring;
+            so.FindProperty("contrastRim").objectReferenceValue = rim;
             so.ApplyModifiedPropertiesWithoutUndo();
 
             SavePrefab(root, path, existed);
