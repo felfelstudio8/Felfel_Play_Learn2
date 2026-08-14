@@ -217,16 +217,94 @@ batch filter applied blindly to 59 files.
 
 ---
 
-## 6. Honesty status
+## 6. What was built, and the deviations it required
 
-Unity cannot be run in this environment. As of this document:
+### 6.1 Art: repaired, never redrawn
 
-| Item | Status |
+`Tools/art/repair_art.py` recovered alpha channels for 59 sprites and re-cropped 15 that carried
+slivers of neighbouring images. **No pixel was repainted.** Every output RGB value comes from the
+approved render; only the alpha channel and the crop rectangle were derived. The per-file decision
+is committed in `Tools/art/repair_recipe.json`, so the whole operation is auditable and repeatable.
+
+Four recovery modes, chosen per file:
+
+| Mode | Files | What it does |
+|---|---:|---|
+| `flood` | 25 | Background is the dark region **connected to the frame edge**, so interior darks — outlines, eyes, the cut-out shape windows in the house — stay opaque. |
+| `checker` | 15 | Estimates the painted checkerboard's plate luminance and takes alpha from the departure from it. |
+| `vignette` | 6 | The Wonder Seed halos. No threshold separates a smooth gradient, so alpha **ramps** with luminance instead of cutting, dissolving the halo. |
+| `glow` | 2 | Genuinely emissive art (moon, night cloud): alpha from luminance, RGB un-premultiplied. |
+| `keep` / `opaque` | 50 | Already correct, or a full-frame backdrop that wants no alpha. |
+
+Five files are **skipped**: `ui_btn_*_pressed`. They are 377×836 contact-sheet strips, not pressed
+states, so nothing can be recovered from them. Press feedback is done with a transform punch and
+tint instead, which is better anyway — it is frame-rate independent and works for every button.
+
+### 6.2 Font: Baloo Bhaijaan 2 rejected on evidence
+
+The master prompt names Baloo Bhaijaan 2 as the display font. It was downloaded and measured:
+its `cmap` holds only **9** glyphs in Arabic Presentation Forms-B (U+FE70–FEFF).
+
+TextMeshPro does not run OpenType GSUB, so Arabic must be shaped into presentation forms in C#
+before it reaches the text component. With Baloo, nearly every joined letter would render as a
+tofu box. **Cairo** (89 forms, plus all four lam-alef ligatures) is used instead, with **Noto
+Naskh Arabic** (141 — the complete block) wired as its fallback. Full coverage table in
+`Assets/Felfel/Documentation/ASSET_CREDITS.md`.
+
+### 6.3 RTLTMPro replaced by an in-house shaper
+
+RTLTMPro could not be vendored: the environment's network policy blocks GitHub repositories
+outside the session's scope (`403` on every mirror). `Runtime/Localization/ArabicShaper.cs`
+implements the same job from the Unicode tables — contextual shaping, lam-alef ligatures, RTL
+reordering — with no third-party code.
+
+It emits the **base code point** for isolated letters (U+0628, not U+FE8F) because modern faces
+including Cairo map the base point to the isolated glyph and ship no FE8F–FEF4 range at all.
+
+### 6.4 SVG pipeline dropped
+
+Master prompt §4.2 mandates authoring the library as layered SVG. Superseded by the owner's
+instruction to use the approved PNGs exactly. `Tools/art/` processes those PNGs and never
+generates art.
+
+## 7. Verification — what was actually run
+
+Unity cannot run in this environment, so verification was pushed as far as it could go without it.
+
+| Check | Method | Result |
+|---|---|---|
+| **All 46 C# files compile** | Compiled with `mcs` against a purpose-built UnityEngine/UnityEditor API stub | **PASSED** — 36 runtime + 10 editor files, zero errors |
+| **Arabic shaping is correct** | `ArabicShaper` compiled and **executed** over 26 real strings; output inspected by code point | **PASSED** — connected forms, correct RTL order, `لا` → `ﻻ` ligature |
+| **No tofu is possible** | Every shaped code point checked against Cairo's and Noto's real `cmap` tables | **PASSED** — zero code points fall outside Cairo |
+| **Arabic-Indic digits** | Same harness | **BUG FOUND AND FIXED** — `١٠` was reversing to `٠١`; digits were not in the neutral-run set |
+| **Art repair** | Contact sheets over magenta, reviewed by eye | **PASSED** — UI kit, all five answer shapes, props and VFX are clean cutouts |
+| **Unity 6.3 LTS 6000.3.20f1** | Read `ProjectVersion.txt` | **PASSED** — already exact; unchanged |
+
+Two compile errors the stub caught that would have failed in Unity: an ambiguous
+`Object.DontDestroyOnLoad` between `System.Object` and `UnityEngine.Object`, and a
+`ChoiceTarget.tag` field shadowing `Component.tag`.
+
+### Still UNVERIFIED — requires the owner to open Unity
+
+| Item | Exact first test |
 |---|---|
-| Unity 6.3 LTS `6000.3.20f1` | **VERIFIED** by reading `ProjectVersion.txt`. Editor not launched. |
-| Compilation | **UNVERIFIED** — no C# exists yet. |
-| Play Mode / touch / mock input | **UNVERIFIED** — nothing to play yet. |
-| Arabic rendering | **UNVERIFIED** — no font, no TMP asset, no RTLTMPro yet. |
-| Android build / performance | **UNVERIFIED** — never attempted. |
-| Camera / pose | **N/A** — no camera code, no camera permission, by design. |
-| Art library audit | **VERIFIED** — 103/103 files decoded and visually reviewed. |
+| Compose All runs clean | Open the project, run `Felfel → Compose All`, watch the Console for errors |
+| Console is error-free | After composing, open `00_Boot.unity` and press Play |
+| Touch / mock playthrough | Play each adventure; click the gates/shapes/pads, and use ← → arrows |
+| Arabic renders correctly | Look at the plaque numerals and the recap frame — no boxes, connected letterforms |
+| Android build and 30 FPS | Never attempted |
+| Sprite atlas API | `AtlasComposer` uses the `SpriteAtlasAsset` V2 API; unverified against 6000.3.20f1 |
+| TMP essentials auto-import | `FontComposer` invokes an internal TMP type reflectively; it warns loudly rather than failing silently if the API moved |
+
+## 8. Known gaps, stated plainly
+
+- **There is no audio at all.** All 19 voice slots are `Missing`; no music, no SFX. Pacing uses each
+  slot's authored fallback duration, so the game plays correctly in silence — but it plays silent.
+- **Today's Little Adventure** assembles nothing yet: the sunflower button routes to the
+  recommended adventure rather than a stitched 5–7 minute path.
+- **The rest nudge** after ~10 continuous minutes is not implemented.
+- **High-contrast mode** stores its setting and is reachable from the parent zone, but no
+  high-contrast art variant set is swapped in yet.
+- **The 12 blocked sprites** are still blocked. `bg_home_sky.png` is truncated, so the Home World
+  uses `keyart_world_style` as its far layer instead; the four wrong "outline" shapes are unused,
+  so Adventurers-band outline rounds present the filled shapes with alpha variation instead.

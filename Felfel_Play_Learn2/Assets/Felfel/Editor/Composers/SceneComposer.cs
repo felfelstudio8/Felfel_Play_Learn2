@@ -323,8 +323,118 @@ namespace Felfel.EditorTools
             cso.ApplyModifiedPropertiesWithoutUndo();
 
             controllerGo.AddComponent<MapTapRouter>();
+            AddParentZone(cam.gameObject, cam);
 
             Save(s, path);
+        }
+
+
+        /// <summary>
+        /// The parent zone, composed into the Home World. Reached only by a press-and-hold on a
+        /// small lock in a corner - deliberately unremarkable, so a child has no reason to try it.
+        /// </summary>
+        private static void AddParentZone(GameObject parent, Camera cam)
+        {
+            GameObject root = new GameObject("ParentZone");
+            root.transform.SetParent(parent.transform, false);
+
+            GameObject lockGo = new GameObject("LockButton");
+            lockGo.transform.SetParent(root.transform, false);
+            lockGo.transform.localPosition = new Vector3(8.2f, 4.1f, 0f);
+            SpriteRenderer lockSr = lockGo.AddComponent<SpriteRenderer>();
+            lockSr.sprite = FelfelPaths.Sprite("ui_btn_parent_lock");
+            lockSr.sortingOrder = 200;
+            lockGo.transform.localScale = Vector3.one * 0.42f;
+            BoxCollider2D lockCol = lockGo.AddComponent<BoxCollider2D>();
+            if (lockSr.sprite != null) lockCol.size = lockSr.sprite.bounds.size;
+
+            GameObject ring = new GameObject("HoldRing");
+            ring.transform.SetParent(lockGo.transform, false);
+            SpriteRenderer ringSr = ring.AddComponent<SpriteRenderer>();
+            ringSr.sprite = FelfelPaths.Sprite("vfx_glow_ring");
+            ringSr.sortingOrder = 201;
+            ring.SetActive(false);
+
+            GameObject question = MakePanel(root, "QuestionPanel", new Vector3(0f, 0.6f, 0f), 2.4f);
+            ArabicText qText = MakePanelText(question, "Question", new Vector3(0f, 0.55f, -0.1f), 2.4f);
+            ArabicText[] optTexts = new ArabicText[3];
+            BoxCollider2D[] optCols = new BoxCollider2D[3];
+            for (int i = 0; i < 3; i++)
+            {
+                GameObject opt = new GameObject("Option" + i);
+                opt.transform.SetParent(question.transform, false);
+                opt.transform.localPosition = new Vector3((i - 1) * 0.9f, -0.35f, -0.1f);
+                SpriteRenderer os = opt.AddComponent<SpriteRenderer>();
+                os.sprite = FelfelPaths.Sprite("ui_panel_small");
+                os.sortingOrder = 205;
+                opt.transform.localScale = Vector3.one * 0.32f;
+                optCols[i] = opt.AddComponent<BoxCollider2D>();
+                if (os.sprite != null) optCols[i].size = os.sprite.bounds.size;
+                optTexts[i] = MakePanelText(opt, "Value", new Vector3(0f, 0f, -0.1f), 5f);
+            }
+            question.SetActive(false);
+
+            GameObject settings = MakePanel(root, "SettingsPanel", new Vector3(0f, 0.3f, 0f), 3.4f);
+            ArabicText privacy = MakePanelText(settings, "Privacy", new Vector3(0f, -0.28f, -0.1f), 1.1f);
+            ArabicText recommend = MakePanelText(settings, "Recommendation", new Vector3(0f, 0.12f, -0.1f), 1.3f);
+            GameObject close = new GameObject("CloseButton");
+            close.transform.SetParent(settings.transform, false);
+            close.transform.localPosition = new Vector3(1.28f, 0.72f, -0.1f);
+            SpriteRenderer cs = close.AddComponent<SpriteRenderer>();
+            cs.sprite = FelfelPaths.Sprite("ui_btn_close");
+            cs.sortingOrder = 210;
+            close.transform.localScale = Vector3.one * 0.16f;
+            BoxCollider2D closeCol = close.AddComponent<BoxCollider2D>();
+            if (cs.sprite != null) closeCol.size = cs.sprite.bounds.size;
+            settings.SetActive(false);
+
+            ParentGate gate = root.AddComponent<ParentGate>();
+            ParentZoneView view = root.AddComponent<ParentZoneView>();
+            SerializedObject so = new SerializedObject(view);
+            so.FindProperty("gate").objectReferenceValue = gate;
+            so.FindProperty("lockButton").objectReferenceValue = lockCol;
+            so.FindProperty("holdRing").objectReferenceValue = ringSr;
+            so.FindProperty("questionPanel").objectReferenceValue = question;
+            so.FindProperty("questionText").objectReferenceValue = qText;
+            so.FindProperty("settingsPanel").objectReferenceValue = settings;
+            so.FindProperty("privacyText").objectReferenceValue = privacy;
+            so.FindProperty("recommendationText").objectReferenceValue = recommend;
+            so.FindProperty("closeButton").objectReferenceValue = closeCol;
+            so.FindProperty("worldCamera").objectReferenceValue = cam;
+            SerializedProperty ot = so.FindProperty("optionTexts");
+            SerializedProperty ob = so.FindProperty("optionButtons");
+            ot.arraySize = 3; ob.arraySize = 3;
+            for (int i = 0; i < 3; i++)
+            {
+                ot.GetArrayElementAtIndex(i).objectReferenceValue = optTexts[i];
+                ob.GetArrayElementAtIndex(i).objectReferenceValue = optCols[i];
+            }
+            so.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        private static GameObject MakePanel(GameObject parent, string name, Vector3 pos, float scale)
+        {
+            GameObject go = new GameObject(name);
+            go.transform.SetParent(parent.transform, false);
+            go.transform.localPosition = pos;
+            go.transform.localScale = Vector3.one * scale;
+            SpriteRenderer sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = FelfelPaths.Sprite("ui_panel_frame");
+            sr.sortingOrder = 202;
+            return go;
+        }
+
+        private static ArabicText MakePanelText(GameObject parent, string name, Vector3 pos, float fontSize)
+        {
+            GameObject go = new GameObject(name);
+            go.transform.SetParent(parent.transform, false);
+            go.transform.localPosition = pos;
+            TMPro.TextMeshPro tmp = go.AddComponent<TMPro.TextMeshPro>();
+            tmp.fontSize = fontSize;
+            tmp.alignment = TMPro.TextAlignmentOptions.Center;
+            tmp.color = FelfelPalette.EarthBrown;
+            tmp.enableWordWrapping = true;
+            return go.AddComponent<ArabicText>();
         }
 
         // ------------------------------------------------------------- Number Garden
